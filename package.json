@@ -3,6 +3,7 @@
   "version": "3.0.4",
   "description": "webpack loader for using CSS modules in Elm code",
   "main": "index.js",
+  "packageManager": "yarn@1.22.22",
   "repository": "git@github.com:cultureamp/elm-css-modules-loader.git",
   "keywords": [
     "webpack",
