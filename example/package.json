@@ -15,5 +15,8 @@
   "scripts": {
     "build": "webpack"
   },
-  "packageManager": "yarn@1.22.22"
+  "packageManager": "yarn@1.22.22",
+  "resolutions": {
+    "webpack/json5": "^1.0.2"
+  }
 }
