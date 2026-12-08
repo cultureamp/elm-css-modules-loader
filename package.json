@@ -92,6 +92,6 @@
     "loader-utils": "^1.1.0"
   },
   "devDependencies": {
-    "elm": "0.19.1-4"
+    "elm": "0.19.3-0"
   }
 }
